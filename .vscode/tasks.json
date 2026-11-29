@@ -1,0 +1,34 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Dungeon Knight",
+            "type": "shell",
+            "command": "D:/Downloads/x86_64-16.2.0-release-mcf-seh-ucrt-rt_v14-rev1/mingw64/bin/g++.exe",
+            "args": [
+                "-std=c++14",
+                "-g",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/Game.cpp",
+                "${workspaceFolder}/NhanVat.cpp",
+                "${workspaceFolder}/QuaiVat.cpp",
+                "${workspaceFolder}/ChienDau.cpp",
+                "${workspaceFolder}/HamNguc.cpp",
+                "${workspaceFolder}/SaveLoad.cpp",
+                "-o",
+                "${workspaceFolder}/DungeonKnight.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Dungeon Knight",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/DungeonKnight.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/Downloads/x86_64-16.2.0-release-mcf-seh-ucrt-rt_v14-rev1/mingw64/bin/gdb.exe",
+            "preLaunchTask": "Build Dungeon Knight"
+        }
+    ]
+}
